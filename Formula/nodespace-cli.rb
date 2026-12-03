@@ -7,7 +7,7 @@ class NodespaceCli < Formula
   # scripts/update-homebrew-cask.ts documents for the sibling cask.
   # `brew audit --strict` flags this as "redundant with version scanned
   # from URL"; that's a known, accepted trade-off, not an oversight.
-  version "0.3.14"
+  version "0.3.15"
   # nodespace-core's actual LICENSE file is FSL-1.1-Apache-2.0 (Functional
   # Source License), which has no SPDX identifier -- `license
   # :cannot_represent` is Homebrew's documented escape hatch for exactly
@@ -44,13 +44,13 @@ class NodespaceCli < Formula
   # Ships prebuilt binaries from nodespace-core's GitHub Releases, same as
   # the cask -- there's no source build here, just like the cask's .dmg.
   #
-  # v0.3.14 has no macOS Intel build (see the on_intel odie below). Every
+  # v0.3.15 has no macOS Intel build (see the on_intel odie below). Every
   # digest below was computed locally from bytes actually downloaded from
   # the release.
   on_macos do
     on_arm do
       url "https://github.com/NodeSpaceAI/nodespace-core/releases/download/v#{release_version}/nodespace-aarch64-apple-darwin"
-      sha256 "a2366269e40a044664db2c071d0d253254962b36043f75590e1694566999bebb"
+      sha256 "6a5b3784948fda71fca5f5d312e07275a09fb9643dc8f376d34576e0fae78a3c"
     end
     on_intel do
       odie "nodespace-cli has no macOS Intel build in v#{release_version}. " \
@@ -62,11 +62,11 @@ class NodespaceCli < Formula
   on_linux do
     on_arm do
       url "https://github.com/NodeSpaceAI/nodespace-core/releases/download/v#{release_version}/nodespace-aarch64-unknown-linux-gnu"
-      sha256 "76ee9b1c3e42b3ddc54083293fcee6d8bce1f2241fb69236e477f00a96d3de9d"
+      sha256 "0f2aebc97205adcf6ce7b67c8888c8c5521c6ca4795d9d860a08b14705304017"
     end
     on_intel do
       url "https://github.com/NodeSpaceAI/nodespace-core/releases/download/v#{release_version}/nodespace-x86_64-unknown-linux-gnu"
-      sha256 "c0782937d1568b1173d7762974aa0cd9d03f5e73de0ddd3addcc7d7049e98109"
+      sha256 "d851cc670bbcb6b0f41334b315ff83d9037e35d892740835f07e579fe8082657"
     end
   end
 
@@ -102,17 +102,17 @@ class NodespaceCli < Formula
     on_macos do
       on_arm do
         url "https://github.com/NodeSpaceAI/nodespace-core/releases/download/v#{release_version}/nodespaced-aarch64-apple-darwin"
-        sha256 "17147e9c21a641a70e9461dacc286df3d6af1fb17d817875f42084d961ffe67a"
+        sha256 "c5c9f506f89f8b853ed08a7bedb1c20dff73f1fb09943c0c504b0bd6ccc09b53"
       end
     end
     on_linux do
       on_arm do
         url "https://github.com/NodeSpaceAI/nodespace-core/releases/download/v#{release_version}/nodespaced-aarch64-unknown-linux-gnu"
-        sha256 "8b3bed57496e4456b2e11c18f80d126b8be1a3d2585eadc3f6f910240a10d958"
+        sha256 "dd4eca585ebb01d390c1120d0d18792ab10015da901aca7a910815304b755a69"
       end
       on_intel do
         url "https://github.com/NodeSpaceAI/nodespace-core/releases/download/v#{release_version}/nodespaced-x86_64-unknown-linux-gnu"
-        sha256 "3933b27a5b1bc12b7116c5503393e99321430a3cf2008c1be812698a254d8291"
+        sha256 "00c3cbb046b0824893845541e364e30d20771d309a23db3ae9d50966af2cf4ec"
       end
     end
   end
