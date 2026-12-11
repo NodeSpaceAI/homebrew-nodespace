@@ -1,6 +1,6 @@
 cask "nodespace" do
-  version "0.3.16"
-  sha256 "7a738898054a0a082e728ecde0da2a2eed0928dbff69153485aa365f8fc6184f"
+  version "0.3.17"
+  sha256 "988cece3b35bb9bb958a8f6d07381cae56afc403a1b6a7cb7c804bf619dac831"
 
   # Apple Silicon (arm64) is the only supported macOS target. This is an
   # intentional decision, not a leftover workaround: there is no way to
